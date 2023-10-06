@@ -9,7 +9,7 @@ The project purpose is the development of a software solution, but it will focus
 ![Habitação](https://rharquitectos.com.pt/wp-content/uploads/2012/09/Rog%C3%A9rio-Henriques-Arquitectos-Edif%C3%ADcio-de-Habita%C3%A7%C3%A3o-Coletiva-Montijo-01.jpg)
 
 Este projeto será constituído por 7 'sprints':
-* Sprint01 - Visão de Projeto
+* Sprint01 - [Visão de Projeto](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP01.ProjectVision)
 * Sprint02 - Definição de Negócio
 * Sprint03 - Requerimentos 
 * Sprint04 - Planeamento do Projeto
