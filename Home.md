@@ -11,10 +11,10 @@ The project purpose is the development of a software solution, but it will focus
 Este projeto será constituído por 7 'sprints':
 * Sprint01 - [Visão de Projeto](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP01.ProjectVision)
 * Sprint02 - [Definição de Negócio](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP02.BusinessDef)
-* Sprint03 - Requerimentos 
-* Sprint04 - Planeamento do Projeto
-* Sprint05 - Desenvolvimento 01
-* Sprint06 - Desenvolvimento 02
+* Sprint03 - [Requerimentos](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP03.Requirements)
+* Sprint04 - [Planeamento do Projeto](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP04.ProjectPlan)
+* Sprint05 - [Desenvolvimento 01](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP05.SprintDev)
+* Sprint06 - [Desenvolvimento 02](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP06.SprintDev)
 * Sprint07 - <>
 
 # Notas:
