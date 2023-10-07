@@ -4,11 +4,9 @@ Bem-vindos à Habitação wiki!
 
 O objetivo deste wiki é fornecer um exemplo para documentação.
 
-O objetivo do projeto é o desenvolvimento de uma solução de software, mas terá como foco as atividades de análise e design de software. Para demonstração utilizaremos o sistema informático implementado para gestão das obras de construção civil.
+O objetivo do projeto é o desenvolvimento de uma solução de software, mas terá como foco as atividades de análise e design de software. Para demonstração utilizaremos o sistema informático implementado para gestão das residências universitárias do IPCA.
 
-![Construção Civil](https://imobireport.com.br/wp-content/uploads/2022/07/tecnologia-na-construcao-civil.jpg)
-
-
+![Residências Universitárias](https://d33wubrfki0l68.cloudfront.net/9699a4718796288d1cf42245035cf0fcb91d10c2/03e95/images/uploads/xior-areosa_1.png)
 
 Este projeto será constituído por 7 'sprints':
 * Sprint01 - [Visão de Projeto](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP01.ProjectVision)
