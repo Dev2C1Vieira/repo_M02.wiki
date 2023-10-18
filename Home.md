@@ -1,28 +1,28 @@
-Bem-vindos à Habitação wiki!
+Welcome to the Habitação wiki!
 
-# [Residência Universitária](https://github.com/Dev2C1Vieira/repo_M02/wiki) 
+# [University Residence](https://github.com/Dev2C1Vieira/repo_M02/wiki) 
 
-O objetivo deste wiki é fornecer um exemplo para documentação.
+The purpose of this wiki is to provide an example for documentation.
 
-O objetivo do projeto é o desenvolvimento de uma solução de software, mas terá como foco as atividades de análise e design de software. Para demonstração utilizaremos o sistema informático implementado para gestão das residências universitárias do IPCA.
+The goal of the project is the development of a software solution, but will focus on software analysis and design activities. For demonstration, we will use the computer system implemented to manage IPCA university residences.
 
-![Residências Universitárias](https://d33wubrfki0l68.cloudfront.net/9699a4718796288d1cf42245035cf0fcb91d10c2/03e95/images/uploads/xior-areosa_1.png)
+![University Residences](https://d33wubrfki0l68.cloudfront.net/9699a4718796288d1cf42245035cf0fcb91d10c2/03e95/images/uploads/xior-areosa_1.png)
 
-Este projeto será constituído por 7 sprints:
-* Sprint01 - [Visão de Projeto](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP01.ProjectVision)
+This project will consist of 7 sprints:
+* Sprint01 - [Project Vision](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP01.ProjectVision)
 
-* Sprint02 - [Definição de Negócio](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP02.BusinessDef)
+* Sprint02 - [Business Definition](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP02.BusinessDef)
 
-* Sprint03 - [Requerimentos](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP03.Requirements)
+* Sprint03 - [Requirements](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP03.Requirements)
 
-* Sprint04 - [Planeamento do Projeto](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP04.ProjectPlan)
+* Sprint04 - [Project Planning](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP04.ProjectPlan)
 
-* Sprint05 - [Desenvolvimento 01](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP05.SprintDev)
+* Sprint05 - [Development 01](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP05.SprintDev)
 
-* Sprint06 - [Desenvolvimento 02](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP06.SprintDev)
+* Sprint06 - [Development 02](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP06.SprintDev)
 
 * Sprint07 - <>
 
-# Notas:
+# Notes:
 
-Os diagramas UML foram construídos utilizando o software [Visual Paradigm](https://www.visual-paradigm.com/).
+The UML diagrams were built using [Visual Paradigm](https://www.visual-paradigm.com/) software.
