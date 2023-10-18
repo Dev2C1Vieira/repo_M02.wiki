@@ -8,7 +8,7 @@ O objetivo do projeto é o desenvolvimento de uma solução de software, mas ter
 
 ![Residências Universitárias](https://d33wubrfki0l68.cloudfront.net/9699a4718796288d1cf42245035cf0fcb91d10c2/03e95/images/uploads/xior-areosa_1.png)
 
-Este projeto será constituído por 7 'sprints':
+Este projeto será constituído por 7 sprints:
 * Sprint01 - [Visão de Projeto](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP01.ProjectVision)
 
 * Sprint02 - [Definição de Negócio](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP02.BusinessDef)
