@@ -21,7 +21,7 @@ This project will consist of 7 sprints:
 
 * Sprint06 - [Development 02](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP06.SprintDev)
 
-* Sprint07 - <>
+* Sprint07 - [Development 03](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP07.SprintDev)
 
 # Notes:
 
